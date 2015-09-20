@@ -1,1 +1,0 @@
-They are the best in bed under the covers. 
